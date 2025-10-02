@@ -1,0 +1,16 @@
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\bin\Debug\net7.0-windows\frmSalesTax.exe
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\bin\Debug\net7.0-windows\frmSalesTax.deps.json
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\bin\Debug\net7.0-windows\frmSalesTax.runtimeconfig.json
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\bin\Debug\net7.0-windows\frmSalesTax.dll
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\bin\Debug\net7.0-windows\frmSalesTax.pdb
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\obj\Debug\net7.0-windows\frmSalesTax.Form1.resources
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\obj\Debug\net7.0-windows\frmSalesTax.csproj.GenerateResource.cache
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\obj\Debug\net7.0-windows\frmSalesTax.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\obj\Debug\net7.0-windows\frmSalesTax.AssemblyInfoInputs.cache
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\obj\Debug\net7.0-windows\frmSalesTax.AssemblyInfo.cs
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\obj\Debug\net7.0-windows\frmSalesTax.csproj.CoreCompileInputs.cache
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\obj\Debug\net7.0-windows\frmSalesTax.dll
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\obj\Debug\net7.0-windows\refint\frmSalesTax.dll
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\obj\Debug\net7.0-windows\frmSalesTax.pdb
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\obj\Debug\net7.0-windows\frmSalesTax.genruntimeconfig.cache
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\InvoiceTotal\frmSalesTax\obj\Debug\net7.0-windows\ref\frmSalesTax.dll

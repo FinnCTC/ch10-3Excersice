@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch10\\InvoiceTotal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AFA4C88E-2E6F-42E4-8D6E-2C2E00494B9D}|InvoiceTotal\\InvoiceTotal.csproj|c:\\users\\fmayberry1s\\desktop\\review exercises\\ch10\\invoicetotal\\invoicetotal\\frmsalestax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFA4C88E-2E6F-42E4-8D6E-2C2E00494B9D}|InvoiceTotal\\InvoiceTotal.csproj|solutionrelative:invoicetotal\\frmsalestax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFA4C88E-2E6F-42E4-8D6E-2C2E00494B9D}|InvoiceTotal\\InvoiceTotal.csproj|c:\\users\\fmayberry1s\\desktop\\review exercises\\ch10\\invoicetotal\\invoicetotal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFA4C88E-2E6F-42E4-8D6E-2C2E00494B9D}|InvoiceTotal\\InvoiceTotal.csproj|solutionrelative:invoicetotal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFA4C88E-2E6F-42E4-8D6E-2C2E00494B9D}|InvoiceTotal\\InvoiceTotal.csproj|c:\\users\\fmayberry1s\\desktop\\review exercises\\ch10\\invoicetotal\\invoicetotal\\frmsalestax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AFA4C88E-2E6F-42E4-8D6E-2C2E00494B9D}|InvoiceTotal\\InvoiceTotal.csproj|solutionrelative:invoicetotal\\frmsalestax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFA4C88E-2E6F-42E4-8D6E-2C2E00494B9D}|InvoiceTotal\\InvoiceTotal.csproj|C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch10\\InvoiceTotal\\invoicetotal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AFA4C88E-2E6F-42E4-8D6E-2C2E00494B9D}|InvoiceTotal\\InvoiceTotal.csproj|solutionrelative:invoicetotal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch10\\InvoiceTotal\\InvoiceTotal\\Form1.cs",
+              "RelativeDocumentMoniker": "InvoiceTotal\\Form1.cs",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch10\\InvoiceTotal\\InvoiceTotal\\Form1.cs",
+              "RelativeToolTip": "InvoiceTotal\\Form1.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T19:29:49.232Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmSalesTax.cs",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch10\\InvoiceTotal\\InvoiceTotal\\frmSalesTax.cs",
+              "RelativeDocumentMoniker": "InvoiceTotal\\frmSalesTax.cs",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch10\\InvoiceTotal\\InvoiceTotal\\frmSalesTax.cs*",
+              "RelativeToolTip": "InvoiceTotal\\frmSalesTax.cs*",
+              "ViewState": "AgIAADIAAAAAAAAAAAAIwEcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T19:12:46.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmSalesTax.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch10\\InvoiceTotal\\InvoiceTotal\\frmSalesTax.cs",
+              "RelativeDocumentMoniker": "InvoiceTotal\\frmSalesTax.cs",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch10\\InvoiceTotal\\InvoiceTotal\\frmSalesTax.cs [Design]*",
+              "RelativeToolTip": "InvoiceTotal\\frmSalesTax.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T19:08:31.806Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch10\\InvoiceTotal\\InvoiceTotal\\Form1.cs",
+              "RelativeDocumentMoniker": "InvoiceTotal\\Form1.cs",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch10\\InvoiceTotal\\InvoiceTotal\\Form1.cs [Design]",
+              "RelativeToolTip": "InvoiceTotal\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T19:19:03.1Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
